@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Harbi TV</string>
+    <string name="latest_movies">أفلام حديثة</string>
+    <string name="latest_series">مسلسلات حديثة</string>
+    <string name="latest_anime">الأنمي الحديث</string>
+    <string name="show_all">عرض الكل</string>
+    <string name="phone_pairing">ربط الهاتف</string>
+    <string name="scan_qr_to_pair">امسح الباركود لربط الهاتف</string>
+    <string name="pairing_code_format">رمز الربط اليدوي: %1$s (صالح لمدة 5 دقائق)</string>
+    <string name="category_movie">فلم</string>
+    <string name="category_series">مسلسل</string>
+    <string name="category_anime">أنمي</string>
+    <string name="play">تشغيل</string>
+    <string name="no_stream_yet">لا يوجد رابط تشغيل لهذا العنوان بعد. أضف رابط البث في مصدر البيانات أولًا.</string>
+    <string name="sample_description">بيانات تجريبية لعرض الواجهة. استبدلها ببيانات الـAPI الحقيقية عند ربط الخادم.</string>
+</resources>
